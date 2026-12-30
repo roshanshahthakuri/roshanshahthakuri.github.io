@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var GITHUB = "https://github.com/roshanshahthakuri57";
+  var GITHUB = "https://github.com/roshanshahthakuri";
   var EMAIL = "kxah02@gmail.com";
 
   var DATA = {
